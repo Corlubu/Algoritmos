@@ -11,7 +11,7 @@ El objetivo de este repositorio es que la teoría cobre vida. Te invito a clonar
 
 ## 🗂️ Estructura del Repositorio
 
-Los scripts están organizados según su aparición en los capítulos del libro:
+Los scripts están organizados en orden alfabético, por ejemplo para los capítulos del libro, se tiene:
 
 ### 🔸 Capítulo 3: Aprendizaje Automático Clásico
 * `Paradigmas_ML.py` - Simulación visual de regresión, clustering y aprendizaje por refuerzo.
